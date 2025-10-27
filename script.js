@@ -1,7 +1,7 @@
 //informazione su utente chilometri e sconti//
 
 //chiedi all'utente i chilometri da inserire//
-const chilometri = parseFloat(promt("inserire i chilometri da percorrere:"));
+const chilometri = parseFloat(prompt("inserire i chilometri da percorrere:"));
 
 //chiedere di inserire l'età//
 const età = parseInt(prompt("inserire la sua età:"));
