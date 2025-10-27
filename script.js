@@ -21,6 +21,7 @@ if (età < 18) {
        
 // mostrare il prezzo finale//
 prezzoBiglietto = prezzoBiglietto.toFixed(2);
-alert("il prezzo finale del biglietto è: " + prezzoBiglietto + " euro");
+console.log("il prezzo del biglietto è: " + prezzoBiglietto + " euro");
+
 
 
